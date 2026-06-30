@@ -131,7 +131,8 @@ The SQL analysis includes:
 
 ## Dashboard Preview
 
-https://github.com/Akash-672/customer-behavior-analysis/blob/main/Screenshot.png
+<img width="1352" height="733" alt="Screenshot" src="https://github.com/user-attachments/assets/d68f223d-b756-4e93-b571-4401cb5b1a99" />
+
 ---
 
 ## Key Insights
